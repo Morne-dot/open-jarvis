@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Open Jarvis</string>
+    <string name="welcome_message">Hello. I am Jarvis. Hold the talk button and speak, or type a message.</string>
+    <string name="reply_placeholder">You said: “%1$s”. Voice and chat work. Phone skills and research are not built yet.</string>
+    <string name="input_placeholder">Type a message</string>
+    <string name="send">Send</string>
+    <string name="button_talk">Hold to talk</string>
+    <string name="button_listening">Listening… release to send</string>
+    <string name="button_stop_talk">Stop talking</string>
+    <string name="speech_unavailable">Speech recognition is not available on this phone.</string>
+    <string name="speech_no_match">I did not catch that. Hold the button and speak again.</string>
+    <string name="speech_audio_error">The microphone had a problem.</string>
+    <string name="speech_network_error">Speech recognition needs a network connection.</string>
+    <string name="speech_permission_error">I need microphone permission to listen.</string>
+    <string name="speech_busy">Speech recognition is busy. Try again.</string>
+    <string name="speech_failed">Speech recognition failed. Try again.</string>
+    <string name="mic_ready">Microphone is ready. Hold the button to talk.</string>
+    <string name="mic_denied">I need microphone permission to listen. Hold the button again to allow it.</string>
+</resources>
