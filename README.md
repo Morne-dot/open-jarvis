@@ -2,6 +2,32 @@
 
 A small, open-source phone assistant with voice control, device control, and internet research.
 
+## Phase 1: Android app skeleton
+
+The first Android app lives in `app/`. It gives you:
+
+- A text chat screen.
+- Push-to-talk: hold the talk button, speak, and release. The phone's speech to text engine writes what you said.
+- Text to speech: the assistant reads its reply out loud with the phone's text to speech engine.
+- A microphone permission request.
+
+The assistant has no phone skills and no research yet. Its reply repeats your message to show that voice input and speech output work.
+
+## Build and run
+
+Needs Android Studio, or Gradle 8.9 or newer with JDK 17 and Android SDK 35.
+
+```
+git clone https://github.com/Morne-dot/open-jarvis.git
+cd open-jarvis
+gradle wrapper --gradle-version 8.9
+./gradlew assembleDebug
+```
+
+The repository has no `gradle-wrapper.jar` file. The `gradle wrapper` command creates it. Or open the folder in Android Studio and let it sync.
+
+The debug app is at `app/build/outputs/apk/debug/app-debug.apk`.
+
 ## Goals
 
 - **Voice first.** Talk to the assistant. It answers out loud.
@@ -13,10 +39,6 @@ A small, open-source phone assistant with voice control, device control, and int
 ## Platform
 
 Android first. Full control of phone features needs Android permissions, services, and APIs. Apple does not allow this level of control on iOS.
-
-## Status
-
-Design stage. The repository holds the design and roadmap. App code comes next.
 
 ## Documents
 
